@@ -63,3 +63,142 @@ button:hover {
 a button {
     margin-top: 20px;
 }
+
+body.dark {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+body.dark .container {
+    background: #1e1e1e;
+    border-top: 6px solid #90caf9;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+}
+
+body.dark h1, 
+body.dark h2, 
+body.dark h3, 
+body.dark label {
+    color: #90caf9;
+}
+
+body.dark input, 
+body.dark select {
+    background: #2a2a2a;
+    color: #e0e0e0;
+    border: 1px solid #90caf9;
+}
+
+body.dark button {
+    background: #1565c0;
+}
+
+nav a {
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    input, select, button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+header img {
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+div a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #1e88e5;
+}
+
+div a:hover {
+    color: #ff5722;
+}
+#contactForm input, #contactForm textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+#contactForm button {
+    background: #1e88e5;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background: #1565c0;
+}
+
+#newsletterForm input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+#newsletterForm button {
+    background: #43a047;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#newsletterForm button:hover {
+    background: #2e7d32;
+}
+
+// Save BMI
+function saveBMI() {
+    let bmiValue = document.getElementById("bmiResult").innerText;
+    localStorage.setItem("userBMI", bmiValue);
+    alert("BMI saved successfully!");
+}
+
+// Save Water Intake
+function saveWater() {
+    let waterValue = document.getElementById("waterResult").innerText;
+    localStorage.setItem("userWater", waterValue);
+    alert("Water Intake saved successfully!");
+}
+
+// Save Calories
+function saveCalories() {
+    let calorieValue = document.getElementById("calorieResult").innerText;
+    localStorage.setItem("userCalories", calorieValue);
+    alert("Calories saved successfully!");
+}
+

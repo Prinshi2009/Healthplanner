@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile - HealthPlanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header style="background:#1e88e5; color:white; padding:15px; text-align:center;">
+    <h1>User Profile</h1>
+  </header>
+
+  <div class="container">
+    <h2>Profile Settings</h2>
+    <form id="profileForm">
+      <label for="profileName">Name:</label><br>
+      <input type="text" id="profileName"><br><br>
+
+      <label for="profileEmail">Email:</label><br>
+      <input type="email" id="profileEmail"><br><br>
+
+      <label for="waterGoal">Daily Water Goal (Liters):</label><br>
+      <input type="number" id="waterGoal" step="0.1"><br><br>
+
+      <label for="darkMode">Default Dark Mode:</label>
+      <input type="checkbox" id="darkMode"><br><br>
+
+      <button type="submit">Save Profile</button>
+    </form>
+    <p id="profileStatus" style="color:green; font-weight:bold;"></p>
+  </div>
+
+  <footer style="background:#1565c0; color:white; padding:10px; text-align:center; margin-top:30px;">
+    <p>&copy; 2025 HealthPlanner | Designed by Princy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

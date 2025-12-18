@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - HealthPlanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header style="background:#1e88e5; color:white; padding:15px; text-align:center;">
+    <h1>HealthPlanner Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <h2>Welcome to your Dashboard</h2>
+    <p>Here you can view your saved health plans and progress.</p>
+
+    <div class="card">
+      <h3>Your BMI Record</h3>
+      <p>BMI: <span id="bmiRecord">--</span></p>
+    </div>
+
+    <div class="card">
+      <h3>Your Water Intake</h3>
+      <p>Daily Target: <span id="waterRecord">--</span></p>
+    </div>
+
+    <div class="card">
+      <h3>Your Calorie Tracker</h3>
+      <p>Calories Consumed: <span id="calorieRecord">--</span></p>
+    </div>
+  </div>
+
+  <footer style="background:#1565c0; color:white; padding:10px; text-align:center; margin-top:30px;">
+    <p>&copy; 2025 HealthPlanner | Designed by Princy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<section style="margin:30px 0; text-align:center;">
+    <h2>Export Your Data</h2>
+    <button onclick="exportPDF()">Download as PDF</button>
+    <button onclick="exportCSV()">Download as CSV</button>
+</section>
